@@ -1,0 +1,21 @@
+EfficientNet-B0 Evaluation Results
+============================================================
+
+Test samples: 7000
+ROC AUC: 0.9089
+
+Default threshold (0.5):
+  Accuracy: 0.8341
+  Precision: 0.8769
+  Recall: 0.7774
+  F1-Score: 0.8242
+
+Optimal threshold (0.1309):
+  Accuracy: 0.8353
+  Precision: 0.8594
+  Recall: 0.8017
+  F1-Score: 0.8296
+
+Suggested thresholds:
+  HIGH confidence REAL: < 0.000
+  HIGH confidence FAKE: > 0.873

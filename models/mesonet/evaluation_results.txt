@@ -1,0 +1,23 @@
+MesoNet Evaluation Results
+============================================================
+
+Test samples: 7000
+ROC AUC: 0.5764
+
+Default threshold (0.5):
+  Accuracy: 0.5486
+  Precision: 0.5420
+  Recall: 0.6274
+  F1-Score: 0.5816
+
+Optimal threshold (0.8240):
+  Accuracy: 0.5619
+  Precision: 0.5760
+  Recall: 0.4686
+  F1-Score: 0.5168
+
+False Positive Rate: 34.49%
+
+Suggested thresholds:
+  HIGH confidence REAL: < 0.940
+  HIGH confidence FAKE: > 0.343

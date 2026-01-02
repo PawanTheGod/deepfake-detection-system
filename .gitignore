@@ -1,0 +1,32 @@
+# ===============================
+# DATASETS & GENERATED FILES
+# ===============================
+data/
+ffpp_frames/
+FaceForensics-master/
+saved_models/
+
+# Inference outputs
+inference/faces/
+inference/frames/
+inference/input_videos/
+inference/results/
+
+# Logs & CSVs
+*.csv
+*.log
+
+# Media files
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.conda/
+
+# OS
+.DS_Store
+Thumbs.db
